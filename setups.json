@@ -549,7 +549,15 @@
       "tier": "Tier 2",
       "storeno": "",
       "bay": [
-        "WH303A/X"
+        "WH303A/X",
+        "MB1",
+        "MB2",
+        "MB3",
+        "MWF-MX1-15",
+        "MWF-MX1-20",
+        "MU10-RES",
+        "MU10-GAC",
+        "MU10-05"
       ],
       "minmax": {}
     },
